@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 470" width="1280" height="470" role="img" aria-label="Animated terminal: whoami, focus, projects, cargo run">
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="470" rx="20"/>
+    </clipPath>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#151d27"/>
+      <stop offset="1" stop-color="#101720"/>
+    </linearGradient>
+
+    <clipPath id="l1"><rect x="56" y="82" width="0" height="34"><animate attributeName="width" to="108" begin="0.4s" dur="0.22s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l2"><rect x="56" y="120" width="0" height="34"><animate attributeName="width" to="520" begin="0.7s" dur="0.7s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l3"><rect x="56" y="158" width="0" height="34"><animate attributeName="width" to="200" begin="1.55s" dur="0.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l4"><rect x="56" y="196" width="0" height="34"><animate attributeName="width" to="470" begin="1.95s" dur="0.65s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l5"><rect x="56" y="234" width="0" height="34"><animate attributeName="width" to="188" begin="2.75s" dur="0.28s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l6"><rect x="56" y="272" width="0" height="34"><animate attributeName="width" to="216" begin="3.15s" dur="0.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l7"><rect x="56" y="310" width="0" height="34"><animate attributeName="width" to="292" begin="3.6s" dur="0.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l8"><rect x="56" y="348" width="0" height="34"><animate attributeName="width" to="396" begin="4.1s" dur="0.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l9"><rect x="56" y="386" width="0" height="34"><animate attributeName="width" to="248" begin="4.8s" dur="0.24s" fill="freeze"/></rect></clipPath>
+    <clipPath id="l10"><rect x="56" y="424" width="0" height="34"><animate attributeName="width" to="492" begin="5.2s" dur="0.75s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="470" fill="#0d1117"/>
+
+    <!-- title bar -->
+    <rect width="1280" height="50" fill="url(#bar)"/>
+    <line x1="0" y1="50" x2="1280" y2="50" stroke="#1f2a36"/>
+    <circle cx="34" cy="25" r="6.5" fill="#ff5f57"/>
+    <circle cx="56" cy="25" r="6.5" fill="#febc2e"/>
+    <circle cx="78" cy="25" r="6.5" fill="#28c840"/>
+    <text x="120" y="31" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="17" fill="#6b7785">silas@maglev: ~</text>
+    <text x="1234" y="31" text-anchor="end" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="15" fill="#3d4a59">bash — 80×24</text>
+
+    <g font-family="'Consolas', 'JetBrains Mono', 'Courier New', monospace" font-size="21">
+      <g clip-path="url(#l1)"><text x="58" y="108" fill="#e6edf3"><tspan fill="#ff7a45">$</tspan> whoami</text></g>
+      <g clip-path="url(#l2)"><text x="58" y="146" fill="#9aa5b1">silas · student · vibe coder · Pakistan</text></g>
+
+      <g clip-path="url(#l3)"><text x="58" y="184" fill="#e6edf3"><tspan fill="#ff7a45">$</tspan> cat focus.txt</text></g>
+      <g clip-path="url(#l4)"><text x="58" y="222" fill="#e6edf3">rust · desktop apps · <tspan fill="#38bdf8">open source</tspan></text></g>
+
+      <g clip-path="url(#l5)"><text x="58" y="260" fill="#e6edf3"><tspan fill="#ff7a45">$</tspan> ls projects/</text></g>
+      <g clip-path="url(#l6)"><text x="58" y="298" fill="#ffb08a">maglev-desktop/</text></g>
+
+      <g clip-path="url(#l7)"><text x="58" y="336" fill="#e6edf3"><tspan fill="#ff7a45">$</tspan> cargo run --release</text></g>
+      <g clip-path="url(#l8)"><text x="58" y="374" fill="#7f8994">Compiling maglev-desktop v0.1.0</text></g>
+      <g clip-path="url(#l9)"><text x="58" y="412" fill="#22c55e">Finished in 0.4s ✓</text></g>
+      <g clip-path="url(#l10)"><text x="58" y="450" fill="#e6edf3"><tspan fill="#ff7a45">$</tspan> echo <tspan fill="#febc2e">"let's build something cool"</tspan></text></g>
+    </g>
+
+    <!-- blinking cursor -->
+    <rect x="530" y="432" width="11" height="24" fill="#ff7a45" opacity="0">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" begin="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- scanline sheen -->
+    <rect x="-200" y="0" width="160" height="470" fill="#ffffff" opacity="0.025" transform="skewX(-18)">
+      <animate attributeName="x" values="-200;1400;-200" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="469" rx="19.5" fill="none" stroke="#1f2a36"/>
+</svg>
