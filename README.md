@@ -8,7 +8,7 @@ I'm a student and a vibe coder from Pakistan. I learn by building — most of my
 
 ### What I'm building
 
-**[Maglev Desktop](https://github.com/studycore345-cloud/maglev-desktop)** — an open-source alternative to IDM and torrent clients, written in Rust. It downloads torrents and magnet links, includes a built-in private browser with an ad blocker, and lets you search for torrents and start downloads in one click.
+**[Maglev Desktop](https://github.com/studycore345-cloud/maglev-desktop)** — an open-source alternative to IDM and torrent clients, written in Rust. It downloads torrents and magnet links, includes a built-in private browser with an ad blocker, and lets you search for torrents and start downloads in one click. **[Download for Windows →](https://github.com/studycore345-cloud/maglev-desktop/releases/latest)**
 
 ### Toolbox
 
